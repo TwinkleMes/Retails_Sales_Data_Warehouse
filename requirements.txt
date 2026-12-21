@@ -1,0 +1,25 @@
+# =====================================================
+# Retail Sales Data Warehouse Development
+# Python Requirements
+# =====================================================
+
+# 1. Data Processing and Analysis
+pandas
+numpy
+
+# 2. Data Cleaning and Validation
+python-dateutil
+
+# 3. MySQL Database Connectivity
+mysql-connector-python
+SQLAlchemy
+
+# 4. Data Visualization and Reporting
+matplotlib
+seaborn
+
+# 5. Excel File Handling
+openpyxl
+
+# 6. CSV and File Operations
+chardet
